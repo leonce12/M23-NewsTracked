@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-06T04:32:52.834267+00:00",
+  "updated": "2026-12-06T14:47:08.805926+00:00",
   "count": 800,
   "items": [
+    {
+      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+      "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+      "summary": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T12:49:19+00:00"
+    },
     {
       "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
       "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
       "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
       "source": "Al Jazeera",
       "published": "2026-12-06T02:02:16+00:00"
+    },
+    {
+      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acmp0dTBlanFGblNXOVBwT0lHLVJSTmVBSUZnVFM2VWh2NXNzbk9lVzVWSjJJVzRadUNMcl9FdjdGUUZLM0tFQ21xYk5hWFhBdEc3OFF4dw?oc=5",
+      "summary": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert&nbsp;&nbsp;UN News",
+      "source": "UN News",
+      "published": "2026-12-05T21:00:00+00:00"
     },
     {
       "title": "Democratic Republic of the Congo: In Goma, socioeconomic reintegration is opening up new opportunities for children affected by armed conflict",
@@ -78,6 +92,13 @@
       "summary": "",
       "source": "chimpreports.com",
       "published": "2026-12-04T01:30:00+00:00"
+    },
+    {
+      "title": "Five Ideas to Make Europe’s Conflict Minerals Law Succeed",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWNNR1QzT3hKdG1QSEJXdGtVSG5MSEhOVlJ6S1Znd1pLM0tjakpnRDdsQlVmd1A0cDJrdUZBZWJzU1NnWWIzYkRtS2M5Y0VrcnBIWmRteUdIblYxNzVRb0NzclBCcHZCRHlBdmlOOWI1SEkzNFVnOXM2UG1jSTBVTXJHTS0yN1N4?oc=5",
+      "summary": "Five Ideas to Make Europe’s Conflict Minerals Law Succeed&nbsp;&nbsp;thesentry.org",
+      "source": "thesentry.org",
+      "published": "2026-12-03T21:43:38+00:00"
     },
     {
       "title": "République démocratique du Congo - Nord-Kivu: calendrier des réunions Goma(décembre 2026)",
@@ -5580,27 +5601,6 @@
       "summary": "South Kivu : the front line flares up, violent clashes erupt between FARDC, Burundian soldiers, and Wazalendo militias against the AFC/M23-Twirwaneho&nbsp;&nbsp;SOS Médias Burundi",
       "source": "SOS Médias Burundi",
       "published": "2026-09-04T01:12:22+00:00"
-    },
-    {
-      "title": "Photo of the week-DRC : Kinshasa closes universities in Goma and Bukavu, Mukwege warns of “slow epistemicide”",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS1ZBa1N5bTJ2MXU1SjNod3Qza0YxY0ZuTmR2ZU1JMGY0cW5tdk01QTlXaU1uZzdXTWxZWnZ2eGNGSjhMM01zdTVBN0hYWlhiOVkwU2U3bnNsU1pBNjBQejkzRDZCWHBFX0NDTXYyVzhkMDRIRlBVYTNYMUpLN195dXBxLVJ6Tm52NXBrdHRZUmpmUUtCZTl4MmlfTVZTbkJLZmVyM0w2ZGFqcUg4WDNoQ1l2b2JvUUt2amF4Y1MtcFRid05wTmxGTDlGMjVFSTRjd0NjMzloSGhDQzlKU2t1MFhSOHdLRXM?oc=5",
-      "summary": "Photo of the week-DRC : Kinshasa closes universities in Goma and Bukavu, Mukwege warns of “slow epistemicide”&nbsp;&nbsp;SOS Médias Burundi",
-      "source": "SOS Médias Burundi",
-      "published": "2026-09-03T23:06:42+00:00"
-    },
-    {
-      "title": "DR Congo joins countries pledging embassy move to Jerusalem",
-      "link": "https://www.aljazeera.com/news/2026/9/3/dr-congo-joins-countries-pledging-embassy-move-to-jerusalem?traffic_source=rss",
-      "summary": "DR Congo has renewed its pledge to move its embassy in Israel from Tel Aviv to Jerusalem.",
-      "source": "Al Jazeera",
-      "published": "2026-09-03T23:05:12+00:00"
-    },
-    {
-      "title": "Fizi : two FDNB officers arrestedafter an M23 strike on Hotel Mwalu, suspected of leaking intelligence",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWVhKYTVWWktJTWxKUVkwUERzM2ZDdkZfUzc2SzhTdmoxUGxmUlU2OXp4SGFodVIxU3RPTUhuMmNZSDZaWC1lTHpKclNoMW1uTUxCcWlvVURPRVNEX3djTVJVNURtd3hMUEdnaVlCN1NBLWNKSWFtZlV5cTBITXZGcG1xTDVSdHhWeVBfelRWTlNKXy1tdkVMYXpJUXFMNGY1YzlLUjJDcFRvb05wQy1xem5RSHNRcGhJNm14UTF2R0c3Nm1IRWRUOG1MbktfZWRqeG15SllDMGdzZkRMZlAtWg?oc=5",
-      "summary": "Fizi : two FDNB officers arrestedafter an M23 strike on Hotel Mwalu, suspected of leaking intelligence&nbsp;&nbsp;SOS Médias Burundi",
-      "source": "SOS Médias Burundi",
-      "published": "2026-09-03T21:37:01+00:00"
     }
   ]
 }
