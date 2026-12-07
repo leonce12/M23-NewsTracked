@@ -1,13 +1,34 @@
 {
-  "updated": "2026-12-07T04:52:59.928817+00:00",
+  "updated": "2026-12-07T17:42:59.997250+00:00",
   "count": 800,
   "items": [
+    {
+      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+      "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T16:22:49+00:00"
+    },
+    {
+      "title": "Conflict, Displacement Put DR Congo's Ebola Fight at Risk",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52bUZ1RDBGUUxmb3dheXJ1RkFwYzN5WHRjWmlnTmpQalJBQlpmNHdHX0ZXUVctNXVLYVBlY29WaE1WekNzVjFuTEk5a1N5WlpRTDV0anRYcWNoUXd6TjRaaGhnWGkwX1Q1UHlB?oc=5",
+      "summary": "Conflict, Displacement Put DR Congo's Ebola Fight at Risk&nbsp;&nbsp;allAfrica.com",
+      "source": "allAfrica.com",
+      "published": "2026-12-07T08:04:24+00:00"
+    },
     {
       "title": "Traveller returning from DRC tested for possible Ebola in Australia",
       "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
       "summary": "New South Wales health authorities say the person has &#039;non-specific symptoms of an infection&#039; similar to those of Ebola.",
       "source": "Al Jazeera",
       "published": "2026-12-06T23:48:53+00:00"
+    },
+    {
+      "title": "Uganda's vision for peace could offer the best breakthrough yet in DRC",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc05IakNCZUM5dXhIOFhqblJJbE1JS2xFejNOUDMxcGJORzBEMkx1Qk9pV0JkRGdDOHMyMU9WdXYyVmYxbGFFVzdfY3czZHZpLWVwamFFalhWVGltc3hPQkhsYTF5OWlyMmNYSXBRZ3E0YVgwU3ctTm40WnpINDhNdmJmX3pmRjh6c0JtbkoyQWZzTFBzQ2F3ZkJZRU9JZjVDV0trX3FuQldBMTJnRlFRVEZZS0swOGtjNXQweFlpelJrUDlkZWRv?oc=5",
+      "summary": "Uganda's vision for peace could offer the best breakthrough yet in DRC&nbsp;&nbsp;The Standard",
+      "source": "The Standard",
+      "published": "2026-12-06T13:04:43+00:00"
     },
     {
       "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
@@ -204,6 +225,13 @@
       "summary": "",
       "source": "miragenews.com",
       "published": "2026-12-02T05:30:00+00:00"
+    },
+    {
+      "title": "DR Congo: Islamist Armed Group’s Wave of Killings",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdDN4OWhMNWxCNzRRbXVSWUdNb0RhY0FQNi1PQlM4TUlVSlRURjlHT19KY0N4VDVPdHRjd3plVFQzeFk2ZFlzUHNUUHB1b0pPUnZrd05KVEJzXzhHNE5PNDZQOC1kQm5STzhtamRSSXd1MExrOF9RU0ZSRHduNGlIaDdHSW9UdHRwLUdR?oc=5",
+      "summary": "DR Congo: Islamist Armed Group’s Wave of Killings&nbsp;&nbsp;Human Rights Watch",
+      "source": "Human Rights Watch",
+      "published": "2026-12-02T05:00:01+00:00"
     },
     {
       "title": "Rebel leader Kabila accuses Congo of attacks on rebels following clashes",
@@ -5573,34 +5601,6 @@
       "summary": "New Ebola case confirmed in M23-controlled area in DR Congo&nbsp;&nbsp;Xinhua",
       "source": "Xinhua",
       "published": "2026-09-04T12:18:00+00:00"
-    },
-    {
-      "title": "M23 Rebels Killed As Congolese Army Recaptures South Kivu Towns",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFJlOE9zalZkeHVraHR1U3JiODc1N0F1WkNRV3JuZEMwZGxsV2VkRUdDbmNkRGFjWkJfVkU1SnRKbTJCQXZSOHFSaUdLb2JwWjdaVnRLWDVWSFVjbkh5TVhsNEw1X0JWTmRONjAydlEzN2hlNWZXbVprT3pIcEt1ZXpBc0VqSVBRYXh3N0h3Q2JRcms?oc=5",
-      "summary": "M23 Rebels Killed As Congolese Army Recaptures South Kivu Towns&nbsp;&nbsp;HumAngle",
-      "source": "HumAngle",
-      "published": "2026-09-04T11:20:43+00:00"
-    },
-    {
-      "title": "Rebel-held eastern Congo records new Ebola case after declaring outbreak over",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekUyYmVyRU9hVG1NZmdZbXEtSGgwd1c0THZYRVdrV1dFaWdzb09VR0JNTDNsU19FWGUxckJ1ejhiZWdXT0EwOGZjc2xNNmRkMERtbnBwWlUtU240UldJRnV1M1ZzY1RTNzVrc19ucHVuSnM3dkp4Ql9aZTkyQ0h0eEhUYnlJQUd6dlBmTzd0QTNXdDg0a01KTDJMNFdCNkhLdlpDVG9CX0xqY2VIXzR0cGRB?oc=5",
-      "summary": "Rebel-held eastern Congo records new Ebola case after declaring outbreak over&nbsp;&nbsp;The Straits Times",
-      "source": "The Straits Times",
-      "published": "2026-09-04T10:01:00+00:00"
-    },
-    {
-      "title": "Congo - Kinshasa : DR Congo Army Accused of Bombing of Humanitarian Aircraft in Minembwe",
-      "link": "https://allafrica.com/stories/202609040086.html",
-      "summary": "",
-      "source": "allafrica.com",
-      "published": "2026-09-04T09:45:00+00:00"
-    },
-    {
-      "title": "Injuries as violence erupts at South Africa anti-migrant protest",
-      "link": "http://www.africanews.com/2026/09/04/injuries-as-violence-erupts-at-south-africa-anti-migrant-protest/",
-      "summary": "A demonstration against undocumented migrants in South Africa descended into violence Thursday with one foreign national arrested and a community leader saying five Congolese were hurt",
-      "source": "Africanews",
-      "published": "2026-09-04T06:35:56+00:00"
     }
   ]
 }
